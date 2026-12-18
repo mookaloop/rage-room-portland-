@@ -11,6 +11,7 @@ import {
 } from "@/components/ui/dropdown-menu"
 import { Sheet, SheetClose, SheetContent, SheetTitle, SheetTrigger } from "@/components/ui/sheet"
 import { locations } from "@/lib/locations"
+import GiftCardBanner from "@/components/GiftCardBanner"
 
 const links = [
   { href: "/locations/st-johns", label: "Hopworks Brewery" },
@@ -31,6 +32,7 @@ const waivers = [
 export default function SiteHeader() {
   return (
     <header className="sticky top-0 z-50 border-b border-border bg-background/95 backdrop-blur">
+      <GiftCardBanner />
       <div className="container mx-auto flex h-16 items-center justify-between gap-4 px-4 sm:px-6">
         <Link href="/" className="font-serif text-xl font-black uppercase tracking-wider text-foreground transition-all duration-300 hover:[text-shadow:0_0_12px_hsl(142_71%_45%_/_0.8)] sm:text-2xl">
           Rage Room <span className="text-primary">Portland</span>
