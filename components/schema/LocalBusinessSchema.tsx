@@ -29,8 +29,8 @@ export default function LocalBusinessSchema() {
     openingHours: ["Tu-Th 16:00-21:00", "Fr 12:00-22:00", "Sa 11:00-22:00", "Su 11:00-21:00"],
     image: [
       "https://rageroomportland.co/images/rage-room-logo.png",
-      "https://rageroomportland.co/images/rage-room-interior.jpg",
-      "https://rageroomportland.co/images/axe-throwing-lanes.jpg",
+      "https://rageroomportland.co/images/group-rage-room-jumpsuits.jpeg",
+      "https://rageroomportland.co/images/group-axe-throwing-stickmen.jpeg",
     ],
     logo: "https://rageroomportland.co/images/rage-room-logo.png",
     sameAs: ["https://www.facebook.com/rageroomportland/", "https://www.instagram.com/rageroompdx/"],

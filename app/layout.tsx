@@ -14,10 +14,10 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://rageroomportland.co"),
   title: { default: "Rage Room Portland", template: "%s | Rage Room Portland" },
   description: "Rage rooms and axe throwing at three Portland-area locations: Southeast Portland, St. Johns, and Tualatin.",
-  icons: { icon: "/favicon.png", apple: "/favicon.png" },
+  icons: { icon: "/favicon.ico", apple: "/favicon.ico" },
   manifest: "/site.webmanifest",
-  openGraph: { siteName: "Rage Room Portland", type: "website", images: [{ url: "/favicon.png", width: 250, height: 250, alt: "Rage Room Portland" }] },
-  twitter: { card: "summary_large_image", images: ["/favicon.png"] },
+  openGraph: { siteName: "Rage Room Portland", type: "website", images: [{ url: "https://rageroomportland.co/images/group-rage-room-jumpsuits.jpeg", width: 640, height: 532, alt: "Group in blue jumpsuits posing with a sledgehammer and shovel in front of the Celtic Rage Room Portland wall" }] },
+  twitter: { card: "summary_large_image", images: ["https://rageroomportland.co/images/group-rage-room-jumpsuits.jpeg"] },
 }
 
 export const viewport: Viewport = { themeColor: "#080808", width: "device-width", initialScale: 1 }
