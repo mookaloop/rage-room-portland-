@@ -1,5 +1,6 @@
 import type { Metadata } from "next"
 import ContactClient from "./ContactClient"
+import SiteHeader from "@/components/SiteHeader"
 
 export const metadata: Metadata = {
   title: "Contact | Rage Room Portland",
@@ -9,5 +10,10 @@ export const metadata: Metadata = {
 }
 
 export default function ContactPage() {
-  return <ContactClient />
+  return (
+    <>
+      <SiteHeader />
+      <ContactClient />
+    </>
+  )
 }
