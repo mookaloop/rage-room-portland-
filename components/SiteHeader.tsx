@@ -1,7 +1,7 @@
 "use client"
 
 import Link from "next/link"
-import { ChevronDown, FileText, MapPin, Menu } from "lucide-react"
+import { ChevronDown, FileText, MapPin, Menu, MessageCircle } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import {
   DropdownMenu,
@@ -29,6 +29,25 @@ const waivers = [
   { label: "Stickmen Brewery Waiver", url: locations["tualatin"].waiverUrl },
 ]
 
+
+function TextUsLink({ className = "" }: { className?: string }) {
+  return (
+    <a
+      href="sms:+19718959145"
+      aria-label="Text us for quick answers at (971) 895-9145"
+      title="Text us for quick answers: (971) 895-9145"
+      className={`group flex shrink-0 flex-col items-center justify-center leading-none ${className}`}
+    >
+      <MessageCircle className="size-5 text-primary transition-transform group-hover:scale-110" aria-hidden="true" />
+      <span className="mt-0.5 font-serif text-[13px] font-black italic tracking-wide text-primary">Text us</span>
+      <span className="mt-0.5 hidden text-[9px] font-bold uppercase tracking-wider text-muted-foreground min-[480px]:block lg:hidden 2xl:block">
+        for quick answers
+      </span>
+      <span className="mt-0.5 hidden text-[10px] font-semibold text-muted-foreground 2xl:block">(971) 895-9145</span>
+    </a>
+  )
+}
+
 export default function SiteHeader() {
   return (
     <header className="sticky top-0 z-50 border-b border-border bg-background/95 backdrop-blur">
@@ -39,12 +58,14 @@ export default function SiteHeader() {
         </Link>
 
         {/* Desktop nav */}
-        <nav className="hidden items-center gap-6 lg:flex" aria-label="Primary navigation">
+        <nav className="hidden items-center gap-4 lg:flex xl:gap-5" aria-label="Primary navigation">
           {links.map((link) => (
-            <Link key={link.href} href={link.href} className="text-sm font-bold text-muted-foreground transition-colors hover:text-foreground">
+            <Link key={link.href} href={link.href} className="whitespace-nowrap text-[13px] font-bold text-muted-foreground transition-colors hover:text-foreground xl:text-sm">
               {link.label}
             </Link>
           ))}
+
+          <TextUsLink />
 
           {/* Waiver dropdown */}
           <DropdownMenu>
@@ -72,6 +93,8 @@ export default function SiteHeader() {
         </nav>
 
         {/* Mobile nav */}
+        <div className="flex items-center gap-3 lg:hidden">
+          <TextUsLink />
         <Sheet>
           <SheetTrigger asChild>
             <Button variant="outline" size="icon" className="lg:hidden" aria-label="Open navigation">
@@ -109,6 +132,7 @@ export default function SiteHeader() {
             </nav>
           </SheetContent>
         </Sheet>
+        </div>
       </div>
     </header>
   )
