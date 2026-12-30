@@ -8,7 +8,7 @@ export default function LocalBusinessSchema() {
     description:
       "Portland's premier rage room and axe throwing experience. Smash stress away in soundproof rooms, throw axes like a Viking, and enjoy craft beer. Perfect for team building, parties, and stress relief.",
     url: "https://rageroomportland.co",
-    telephone: "(503) 212-9031",
+    telephone: "(971) 895-9145",
     email: "info@rageroomportland.co",
     priceRange: "$25-$95",
     currenciesAccepted: "USD",

@@ -17,7 +17,7 @@ export type LocationData = {
   directionsUrl: string
 }
 
-const contact = { phone: "(503) 212-9031", phoneHref: "tel:+15032129031", email: "info@rageroomportland.co" }
+const contact = { phone: "(971) 895-9145", phoneHref: "tel:+19718959145", email: "info@rageroomportland.co" }
 
 export const locations: Record<LocationSlug, LocationData> = {
   "st-johns": {

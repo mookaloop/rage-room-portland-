@@ -36,15 +36,15 @@ export default function PartiesEventsClient() {
                   </a>
                 </Button>
                 <Button asChild variant="outline" size="lg" className="font-black uppercase tracking-wider">
-                  <a href="sms:5032129031">
+                  <a href="sms:9718959145">
                     Text Us
                   </a>
                 </Button>
               </div>
               <div className="mt-6 flex flex-wrap items-center gap-6 text-sm text-muted-foreground">
                 <span className="flex items-center gap-2"><MapPin className="size-4 text-secondary" />Portland, Oregon</span>
-                <a href="tel:5032129031" className="flex items-center gap-2 hover:text-foreground transition-colors">
-                  <Phone className="size-4 text-secondary" />(503) 212-9031
+                <a href="tel:9718959145" className="flex items-center gap-2 hover:text-foreground transition-colors">
+                  <Phone className="size-4 text-secondary" />(971) 895-9145
                 </a>
               </div>
             </div>
