@@ -33,10 +33,10 @@ const waivers = [
 function TextUsLink({ className = "" }: { className?: string }) {
   return (
     <a
-      href="sms:+19718959145"
+      href="sms:+19718959145?&body=Hi!%20I%20have%20a%20question%20about%20Rage%20Room%20Portland."
       aria-label="Text us for quick answers at (971) 895-9145"
       title="Text us for quick answers: (971) 895-9145"
-      className={`group flex shrink-0 flex-col items-center justify-center leading-none ${className}`}
+      className={`group flex min-h-11 min-w-11 shrink-0 flex-col items-center justify-center rounded-md px-1 py-1 leading-none transition-colors hover:bg-primary/10 ${className}`}
     >
       <MessageCircle className="size-5 text-primary transition-transform group-hover:scale-110" aria-hidden="true" />
       <span className="mt-0.5 font-serif text-[13px] font-black italic tracking-wide text-primary">Text us</span>
